@@ -1118,14 +1118,14 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
     const save = () => { try { const o = {}; form.querySelectorAll('input,select,textarea').forEach(el => { if (el.type === 'radio' || el.type === 'checkbox') { if (el.checked) o[(el.name || el.id) + '=' + el.value] = 1; } else if (el.id) o[el.id] = el.value; }); localStorage.setItem(KEY, JSON.stringify(o)); } catch (e) {} };
     const load = () => { try { const o = JSON.parse(localStorage.getItem(KEY) || '{}'); form.querySelectorAll('input,select,textarea').forEach(el => { if (el.type === 'radio' || el.type === 'checkbox') el.checked = !!o[(el.name || el.id) + '=' + el.value]; else if (el.id && o[el.id] != null) el.value = o[el.id]; }); } catch (e) {} showSoc(); };
     let cur = 0;
-    const go = k => {
+    const go = (k, move = true) => {
       cur = k; steps.forEach((st, i) => st.classList.toggle('on', i === k));
       dots.forEach((d, i) => { d.classList.toggle('on', i === k); d.classList.toggle('done', i < k); });
       $('astep').textContent = 'Step ' + (k + 1) + ' of 5 · ' + names[k];
       $('abar').style.width = ((k + 1) / 5 * 100) + '%';
       back.hidden = k === 0; next.hidden = k === 4; err.textContent = '';
       if (k === 4) review();
-      const top = form.getBoundingClientRect().top; if (top < 0 || top > innerHeight * 0.6) form.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      if (move) { const top = form.getBoundingClientRect().top; if (top < 0 || top > innerHeight * 0.6) form.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
     };
     const bad = (el, msg) => { el.setAttribute('aria-invalid', 'true'); return msg; };
     const check = k => {
@@ -1161,7 +1161,7 @@ input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;bac
     $('agall').addEventListener('click', () => { form.querySelectorAll('.agr input').forEach(i => i.checked = true); save(); err.textContent = ''; });
     $('acopy').addEventListener('click', async () => { const b = $('acopy'); try { await navigator.clipboard.writeText(text()); b.textContent = 'Copied'; } catch (e) { b.textContent = 'Copy not allowed here'; } setTimeout(() => b.textContent = 'Copy application', 2200); });
     $('aclear').addEventListener('click', () => { form.reset(); try { localStorage.removeItem(KEY); } catch (e) {} showSoc(); go(0); });
-    load(); go(0);
+    load(); go(0, false);
   }
 }
 </script>
