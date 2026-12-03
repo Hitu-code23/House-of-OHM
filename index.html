@@ -439,6 +439,48 @@ select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/
 label{min-width:0}
 @media(max-width:860px){.js .pin .sky{height:auto;aspect-ratio:400/170;margin:6px 0}.js .spics{height:26svh}}
 @media(max-width:860px) and (max-height:700px){.js .spics{height:20svh}.js .pin .sky{aspect-ratio:400/150}.js .phases{min-height:158px}.js .pin h2{font-size:26px}.js .phase h3{font-size:22px}.js .phase p:last-child{font-size:14px;margin-top:4px}}
+
+/* ---------- 5-step application ---------- */
+.app{gap:18px}
+.ahead{display:flex;justify-content:space-between;align-items:center;font-size:14px;font-weight:600;color:var(--gold)}
+.alink{border:0;background:none;color:var(--soft);font:500 14px Figtree,sans-serif;text-decoration:underline;cursor:pointer;min-height:44px;padding:0;justify-self:start}
+.abar{height:6px;border-radius:99px;background:var(--line);overflow:hidden}.abar i{display:block;height:100%;width:20%;background:var(--ch);transition:width .5s cubic-bezier(.2,.8,.2,1)}
+.adots{display:flex;gap:6px;list-style:none;margin:0;padding:0;font-size:12.5px;color:var(--soft)}
+.adots li{flex:1;padding-top:8px;border-top:2px solid var(--line);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.adots li.on{color:var(--ink);font-weight:600;border-color:var(--ch)}.adots li.done{color:var(--ink);border-color:var(--em)}
+.ast{display:none;border:0;margin:0;padding:0;min-width:0;gap:16px}.ast.on{display:grid;animation:up .5s cubic-bezier(.2,.8,.2,1)}
+.ast legend{font:700 clamp(24px,2.6vw,30px)/1.1 Baskervville,serif;padding:0;margin-bottom:14px}
+label i{font-style:normal;font-weight:400;color:var(--soft);font-size:13px}
+.grp{display:grid;gap:10px}.gl{display:block;font-size:15px;font-weight:600}.gl b{color:var(--gold);font-weight:600;margin-left:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.ch{position:relative;display:inline-flex;font-weight:500}
+.ch input{position:absolute;inset:0;opacity:0;margin:0;min-height:0;cursor:pointer}
+.ch span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);font-size:15px;transition:background-color .2s,border-color .2s,color .2s}
+.ch input:checked+span{background:var(--em);border-color:var(--em);color:#F7F1E3}
+.ch input:focus-visible+span{outline:3px solid var(--ch);outline-offset:2px}
+.ch:hover span{border-color:var(--ch)}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;min-height:0;height:28px;padding:0;border:0;background:transparent}
+input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:99px;background:var(--line)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margin-top:-10px;border-radius:50%;background:var(--ch);border:3px solid var(--em);cursor:pointer}
+input[type=range]::-moz-range-track{height:6px;border-radius:99px;background:var(--line)}
+input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--ch);border:3px solid var(--em)}
+.rlab{display:flex;justify-content:space-between;font-size:13px;color:var(--soft)}
+.agrs{display:grid;gap:10px}
+.agr{position:relative;display:flex!important;align-items:flex-start;gap:12px;font-weight:500;font-size:15px;padding:12px 14px;border-radius:14px;background:var(--bg);border:1.5px solid var(--line);cursor:pointer;transition:border-color .2s}
+.agr input{position:absolute;inset:0;opacity:0;margin:0;min-height:0;cursor:pointer}
+.agr .box{flex:none;width:22px;height:22px;border-radius:7px;border:1.5px solid var(--soft);margin-top:1px;transition:background-color .2s,border-color .2s}
+.agr input:checked~.box{background:var(--em) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23E2C27A' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12 5 5 9-10'/%3E%3C/svg%3E") center/16px no-repeat;border-color:var(--em)}
+.agr:has(input:checked){border-color:var(--em)}
+.agr input:focus-visible~.box{outline:3px solid var(--ch);outline-offset:2px}
+.anote{font-size:15px;color:var(--soft)}
+.arev{display:grid;gap:14px;max-height:none}
+.arev section{background:var(--bg);border-radius:16px;padding:14px 16px}
+.arev h4{margin:0 0 8px;font:700 18px Baskervville,serif;display:flex;justify-content:space-between;align-items:center}
+.arev h4 button{border:0;background:none;color:var(--gold);font:600 13px Figtree,sans-serif;cursor:pointer;min-height:36px}
+.arev dl{margin:0;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:6px 12px;font-size:14.5px}.arev dt{color:var(--soft)}.arev dd{margin:0;font-weight:500;overflow-wrap:anywhere}
+.anav{display:flex;justify-content:space-between;gap:12px}.anav #anext{margin-left:auto}
+[aria-invalid=true]{border-color:#B3412F!important;box-shadow:0 0 0 3px rgba(179,65,47,.12)}
+@media(max-width:620px){.adots{display:none}.arev dl{grid-template-columns:minmax(0,1fr)}.arev dt{margin-top:4px}.ch span{font-size:14px;padding:0 14px}}
+.app [hidden]{display:none!important}#aerr:empty{display:none}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.mq{translate:0}.ph img,.finale>img{translate:0}}
 </style>
 </head>
@@ -634,16 +676,47 @@ label{min-width:0}
     <p class="kick">Apply to join</p>
     <h2>A home is <span class="hl">the people in it.</span></h2>
     <p class="lead">Tell us how you live and work. If it's a fit, we'll invite you to see the house and meet the host.</p>
-    <p class="lead">It takes a minute: your answers go to Angela on WhatsApp, and she reads every one herself. Prefer the longer form? <a href="https://ai.rya.ae/projects/house-of-ohm-homes/#apply">Use the full application</a>.</p>
+    <p class="lead">Five short steps: about you, your stay, how you live and the house agreement. Then send it to Angela on WhatsApp; she reads every application herself.</p>
   </div>
-  <form id="f" novalidate>
-    <label>Your name<input id="nm" autocomplete="name" placeholder="Sara Haddad"></label>
-    <div class="two"><label>Move-in month<select id="mv"><option value="">Flexible</option></select></label>
-      <label>Length of stay<select id="ln"><option>1 month</option><option>3 months</option><option selected>6 months</option><option>12 months</option><option>12+ months</option></select></label></div>
-    <label>What brings you to Dubai, and what are you working on?<textarea id="ab" placeholder="Moving from London to build a fintech team; I run before work and cook on Sundays."></textarea></label>
-    <p class="err" id="er" aria-live="polite"></p>
-    <button class="pill" type="submit">Prepare my WhatsApp message</button>
-    <div class="out" id="out"><pre id="msg"></pre><div class="cta" style="margin:0"><a class="pill" id="go" href="#">Open WhatsApp</a><button class="pill ghost" type="button" id="cp">Copy message</button></div><p style="font-size:14px;color:var(--soft)">Or send it to +971 50 280 3973.</p></div>
+  <form id="app" class="app" novalidate>
+    <div class="ahead"><span id="astep">Step 1 of 5</span><button type="button" class="alink" id="aclear">Start again</button></div>
+    <div class="abar"><i id="abar"></i></div>
+    <ol class="adots"><li class="on">About you</li><li>Your stay</li><li>How you live</li><li>House agreement</li><li>Review</li></ol>
+    <fieldset class="ast on" data-s="0"><legend>About you</legend>
+      <label>Full name<input id="fName" autocomplete="name" required></label>
+      <div class="two"><label>Email<input id="fEmail" type="email" autocomplete="email" inputmode="email" required></label>
+      <label>WhatsApp number<input id="fPhone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+971 50 000 0000" required></label></div>
+      <div class="two"><label><span>Nationality <i>optional</i></span><input id="fNat" autocomplete="country-name"></label>
+      <label>Role and company<input id="fRole" autocomplete="organization-title" required></label></div>
+      <label><span>LinkedIn or website <i>optional, helps us verify you</i></span><input id="fLink" type="url" inputmode="url" placeholder="linkedin.com/in/yourname"></label>
+    </fieldset>
+    <fieldset class="ast" data-s="1"><legend>Your stay</legend>
+      <div class="two"><label>Move-in month<select id="fMove" required><option value="">Choose a month</option><option value="Flexible">Flexible</option></select></label>
+      <label>Length of stay<select id="fStay"><option>1 month</option><option>3 months</option><option selected>6 months</option><option>12 months</option><option>12+ months</option></select></label></div>
+      <div class="two"><label>Monthly budget (AED)<select id="fBudget"><option>Under 5,000</option><option selected>5,000 to 7,500</option><option>7,500 to 10,000</option><option>10,000+</option></select></label>
+      <label>Room preference<select id="fRoom"><option>No preference</option><option>Private bathroom preferred</option><option>Larger room</option><option>Quietest room available</option></select></label></div>
+      <label><span>Why Dubai, and why now? <i>optional</i></span><textarea id="fWhy" placeholder="New role, starting a company, relocating with work…"></textarea></label>
+    </fieldset>
+    <fieldset class="ast" data-s="2"><legend>How you live</legend>
+      <div class="grp"><span class="gl">Work pattern</span><div class="chips"><label class="ch"><input type="radio" name="work" value="Office"><span>Office</span></label><label class="ch"><input type="radio" name="work" value="Hybrid"><span>Hybrid</span></label><label class="ch"><input type="radio" name="work" value="Remote"><span>Remote</span></label><label class="ch"><input type="radio" name="work" value="Shifts or travel"><span>Shifts or travel</span></label></div></div>
+      <div class="grp"><span class="gl">Daily rhythm</span><div class="chips"><label class="ch"><input type="radio" name="rhythm" value="Early riser"><span>Early riser</span></label><label class="ch"><input type="radio" name="rhythm" value="Mid-day"><span>Mid-day</span></label><label class="ch"><input type="radio" name="rhythm" value="Night owl"><span>Night owl</span></label></div></div>
+      <div class="grp"><label for="fSocial" class="gl">How social do you like home to be? <b id="fSocialOut">Balanced</b></label><input id="fSocial" type="range" min="1" max="5" step="1" value="3"><div class="rlab"><span>Mostly private</span><span>Love a full house</span></div></div>
+      <div class="grp"><span class="gl">You'd enjoy</span><div class="chips"><label class="ch"><input type="checkbox" name="enjoy" value="Ice bath and recovery"><span>Ice bath and recovery</span></label><label class="ch"><input type="checkbox" name="enjoy" value="Yoga"><span>Yoga</span></label><label class="ch"><input type="checkbox" name="enjoy" value="Sound healing"><span>Sound healing</span></label><label class="ch"><input type="checkbox" name="enjoy" value="Cooking together"><span>Cooking together</span></label><label class="ch"><input type="checkbox" name="enjoy" value="Running in the park"><span>Running in the park</span></label><label class="ch"><input type="checkbox" name="enjoy" value="Founder talks"><span>Founder talks</span></label><label class="ch"><input type="checkbox" name="enjoy" value="Quiet reading"><span>Quiet reading</span></label></div></div>
+      <label><span>What could you share with the house? <i>A skill, a talk, a dinner, a run</i></span><input id="fShare"></label>
+    </fieldset>
+    <fieldset class="ast" data-s="3"><legend>House agreement</legend>
+      <p class="anote">Everyone who lives here agrees to the same few things.</p>
+      <div class="agrs"><label class="agr"><input type="checkbox" id="ag0" value="I'll keep quiet hours from 10pm to 7am"><span class="box" aria-hidden="true"></span><span>I'll keep quiet hours from 10pm to 7am</span></label><label class="agr"><input type="checkbox" id="ag1" value="Overnight guests only with notice to the host and housemates"><span class="box" aria-hidden="true"></span><span>Overnight guests only with notice to the host and housemates</span></label><label class="agr"><input type="checkbox" id="ag2" value="I'll share in keeping common spaces clean"><span class="box" aria-hidden="true"></span><span>I'll share in keeping common spaces clean</span></label><label class="agr"><input type="checkbox" id="ag3" value="No smoking indoors"><span class="box" aria-hidden="true"></span><span>No smoking indoors</span></label><label class="agr"><input type="checkbox" id="ag4" value="I'll provide ID for verification before moving in"><span class="box" aria-hidden="true"></span><span>I'll provide ID for verification before moving in</span></label><label class="agr"><input type="checkbox" id="ag5" value="Everything in this application is true"><span class="box" aria-hidden="true"></span><span>Everything in this application is true</span></label></div>
+      <button type="button" class="alink" id="agall">Tick all six</button>
+    </fieldset>
+    <fieldset class="ast" data-s="4"><legend>Review and send</legend>
+      <p class="anote">This is your application. Send it on WhatsApp, or copy it.</p>
+      <div class="arev" id="arev"></div>
+      <div class="cta"><a class="pill" id="asend" href="#">Send on WhatsApp</a><button type="button" class="pill ghost" id="acopy">Copy application</button></div>
+      <p class="anote">It opens WhatsApp with your application ready to send to +971 50 280 3973.</p>
+    </fieldset>
+    <p class="err" id="aerr" aria-live="polite"></p>
+    <div class="anav"><button type="button" class="pill ghost" id="aback" hidden>← Back</button><button type="button" class="pill" id="anext">Next →</button></div>
   </form>
 </div></section>
 
@@ -684,7 +757,7 @@ label{min-width:0}
   <div class="fcols">
     <div><a class="logo" href="#top" style="color:#F7F1E3"><svg class="mark" width="22" height="28" viewBox="0 0 22 28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M2 27V11a9 9 0 0 1 18 0v16"/><path d="M6.5 27V12a4.5 4.5 0 0 1 9 0v15"/><circle cx="11" cy="4.6" r="1" fill="currentColor" stroke="none"/></svg>HOUSE OF OHM</a><p>Our Home Majlis<br>Al Barsha 3, Dubai</p><p>Angela Brown, Founder</p></div>
     <div><b>The house</b><a href="#day">A day here</a><a href="#house">What's inside</a><a href="#joining">How joining works</a><a href="#faq">Questions</a></div>
-    <div><b>Live with us</b><a href="#quiz">Is OHM for you?</a><a href="#apply">Apply to join</a><a href="https://ai.rya.ae/projects/house-of-ohm-homes/#apply">Full application</a></div>
+    <div><b>Live with us</b><a href="#quiz">Is OHM for you?</a><a href="#apply">Apply to join</a></div>
     <div><b>Talk to us</b><a href="https://wa.me/971502803973?text=HOME">WhatsApp +971 50 280 3973</a><a href="#partner">For villa owners</a></div>
   </div>
   <p class="fmark" aria-hidden="true">House of <i>OHM</i></p>
@@ -700,25 +773,6 @@ label{min-width:0}
   $('prev').addEventListener('click', () => step(-1));
   $('next').addEventListener('click', () => step(1));
   track.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); step(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); } });
-  const mvSel = $('mv');
-  if (mvSel && mvSel.tagName === 'SELECT') { const d = new Date(); for (let k = 0; k < 12; k++) { const m = new Date(d.getFullYear(), d.getMonth() + k, 1), o = document.createElement('option'); o.value = m.getFullYear() + '-' + String(m.getMonth() + 1).padStart(2, '0'); o.textContent = m.toLocaleDateString('en-GB', { month: 'long', year: 'numeric' }); mvSel.append(o); } }
-  const f = $('f'), out = $('out'), msg = $('msg'), go = $('go'), er = $('er');
-  try { const d = JSON.parse(localStorage.getItem('ohm-apply') || '{}'); for (const k of ['nm','mv','ln','ab']) if (d[k]) $(k).value = d[k]; } catch (e) {}
-  f.addEventListener('input', () => { er.textContent = ''; try { localStorage.setItem('ohm-apply', JSON.stringify({nm:$('nm').value, mv:$('mv').value, ln:$('ln').value, ab:$('ab').value})); } catch (e) {} });
-  const month = v => { if (!v) return 'flexible'; const [y, m] = v.split('-').map(Number); return new Date(y, m - 1, 1).toLocaleDateString('en-GB', {month:'long', year:'numeric'}); };
-  f.addEventListener('submit', e => {
-    e.preventDefault();
-    const nm = $('nm').value.trim();
-    if (!nm) { er.textContent = 'Add your name first.'; $('nm').focus(); return; }
-    const text = 'HOME\n\nHi Angela, I would like to apply to House of OHM.\nName: ' + nm + '\nMove-in: ' + month($('mv').value) + '\nStay: ' + $('ln').value + ($('ab').value.trim() ? '\nAbout me: ' + $('ab').value.trim() : '');
-    msg.textContent = text;
-    go.href = 'https://wa.me/971502803973?text=' + encodeURIComponent(text);
-    out.classList.add('on');
-    go.focus();
-  });
-  $('cp').addEventListener('click', async () => {
-    try { await navigator.clipboard.writeText(msg.textContent); $('cp').textContent = 'Copied'; } catch (e) { $('cp').textContent = 'Select the text to copy'; }
-  });
 }
 </script>
 <script>
@@ -1036,6 +1090,73 @@ label{min-width:0}
     const set = () => wa.classList.toggle('away', vis.size > 0);
     const io = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? vis.add(e.target) : vis.delete(e.target)); set(); }, { rootMargin: '0px 0px -15% 0px' });
     zones.forEach(z => io.observe(z));
+  }
+}
+</script>
+<script>
+{
+  const form = document.getElementById('app');
+  if (form) {
+    const $ = id => document.getElementById(id);
+    const steps = [...form.querySelectorAll('.ast')], dots = [...form.querySelectorAll('.adots li')], names = ['About you', 'Your stay', 'How you live', 'House agreement', 'Review and send'];
+    const socialL = ['', 'Mostly private', 'Quiet, friendly', 'Balanced', 'Sociable', 'Love a full house'];
+    const err = $('aerr'), back = $('aback'), next = $('anext'), KEY = 'ohm-application';
+    const mv = $('fMove'); { const d = new Date(); for (let k = 0; k < 12; k++) { const m = new Date(d.getFullYear(), d.getMonth() + k, 1), o = document.createElement('option'); o.value = o.textContent = m.toLocaleDateString('en-GB', { month: 'long', year: 'numeric' }); mv.append(o); } }
+    const soc = $('fSocial'), socOut = $('fSocialOut'); const showSoc = () => socOut.textContent = socialL[+soc.value]; soc.addEventListener('input', showSoc);
+    const vals = n => [...form.querySelectorAll('input[name="' + n + '"]:checked')].map(i => i.value);
+    const data = () => ({
+      'About you': [['Name', $('fName').value], ['Email', $('fEmail').value], ['WhatsApp', $('fPhone').value], ['Nationality', $('fNat').value], ['Role and company', $('fRole').value], ['LinkedIn or website', $('fLink').value]],
+      'Your stay': [['Move-in', mv.value], ['Length of stay', $('fStay').value], ['Monthly budget (AED)', $('fBudget').value], ['Room preference', $('fRoom').value], ['Why Dubai, and why now?', $('fWhy').value]],
+      'How you live': [['Work pattern', vals('work').join(', ')], ['Daily rhythm', vals('rhythm').join(', ')], ['How social', socialL[+soc.value]], ["You'd enjoy", vals('enjoy').join(', ')], ['Could share with the house', $('fShare').value]],
+      'House agreement': [['Agreed', [...form.querySelectorAll('.agr input:checked')].length === 6 ? 'All six points' : '']]
+    });
+    const save = () => { try { const o = {}; form.querySelectorAll('input,select,textarea').forEach(el => { if (el.type === 'radio' || el.type === 'checkbox') { if (el.checked) o[(el.name || el.id) + '=' + el.value] = 1; } else if (el.id) o[el.id] = el.value; }); localStorage.setItem(KEY, JSON.stringify(o)); } catch (e) {} };
+    const load = () => { try { const o = JSON.parse(localStorage.getItem(KEY) || '{}'); form.querySelectorAll('input,select,textarea').forEach(el => { if (el.type === 'radio' || el.type === 'checkbox') el.checked = !!o[(el.name || el.id) + '=' + el.value]; else if (el.id && o[el.id] != null) el.value = o[el.id]; }); } catch (e) {} showSoc(); };
+    let cur = 0;
+    const go = k => {
+      cur = k; steps.forEach((st, i) => st.classList.toggle('on', i === k));
+      dots.forEach((d, i) => { d.classList.toggle('on', i === k); d.classList.toggle('done', i < k); });
+      $('astep').textContent = 'Step ' + (k + 1) + ' of 5 · ' + names[k];
+      $('abar').style.width = ((k + 1) / 5 * 100) + '%';
+      back.hidden = k === 0; next.hidden = k === 4; err.textContent = '';
+      if (k === 4) review();
+      const top = form.getBoundingClientRect().top; if (top < 0 || top > innerHeight * 0.6) form.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    };
+    const bad = (el, msg) => { el.setAttribute('aria-invalid', 'true'); return msg; };
+    const check = k => {
+      form.querySelectorAll('[aria-invalid]').forEach(el => el.removeAttribute('aria-invalid'));
+      const miss = [];
+      if (k === 0) {
+        if (!$('fName').value.trim()) miss.push(bad($('fName'), 'your full name'));
+        if (!/^\S+@\S+\.\S+$/.test($('fEmail').value.trim())) miss.push(bad($('fEmail'), 'a valid email'));
+        if (($('fPhone').value.match(/\d/g) || []).length < 7) miss.push(bad($('fPhone'), 'your WhatsApp number'));
+        if (!$('fRole').value.trim()) miss.push(bad($('fRole'), 'your role and company'));
+      }
+      if (k === 1 && !mv.value) miss.push(bad(mv, 'your move-in month'));
+      if (k === 3) { const un = [...form.querySelectorAll('.agr input')].filter(i => !i.checked); if (un.length) { err.textContent = 'Tick all six points to continue.'; un[0].focus(); return false; } }
+      if (miss.length) { err.textContent = 'Add ' + miss.join(', ') + '.'; const f = form.querySelector('[aria-invalid]'); if (f) f.focus(); return false; }
+      return true;
+    };
+    const text = () => { const d = data(); let t = 'HOME\n\nHi Angela, here is my application for House of OHM.\n'; for (const [g, rows] of Object.entries(d)) { const r = rows.filter(([, v]) => String(v).trim()); if (!r.length) continue; t += '\n' + g.toUpperCase() + '\n' + r.map(([k, v]) => k + ': ' + String(v).trim()).join('\n') + '\n'; } return t; };
+    const review = () => {
+      const box = $('arev'); box.textContent = ''; const d = data(); let gi = 0;
+      for (const [g, rows] of Object.entries(d)) {
+        const sec = document.createElement('section'), h = document.createElement('h4'), t = document.createElement('span'), e = document.createElement('button'), dl = document.createElement('dl');
+        t.textContent = g; e.type = 'button'; e.textContent = 'Edit'; const target = gi++; e.addEventListener('click', () => go(target)); h.append(t, e);
+        rows.forEach(([k, v]) => { const dt = document.createElement('dt'), dd = document.createElement('dd'); dt.textContent = k; dd.textContent = String(v).trim() || '—'; dl.append(dt, dd); });
+        sec.append(h, dl); box.append(sec);
+      }
+      $('asend').href = 'https://wa.me/971502803973?text=' + encodeURIComponent(text());
+    };
+    next.addEventListener('click', () => { if (check(cur)) { save(); go(cur + 1); } });
+    back.addEventListener('click', () => go(cur - 1));
+    form.addEventListener('input', e => { e.target.removeAttribute('aria-invalid'); err.textContent = ''; save(); });
+    form.addEventListener('change', save);
+    form.addEventListener('submit', e => e.preventDefault());
+    $('agall').addEventListener('click', () => { form.querySelectorAll('.agr input').forEach(i => i.checked = true); save(); err.textContent = ''; });
+    $('acopy').addEventListener('click', async () => { const b = $('acopy'); try { await navigator.clipboard.writeText(text()); b.textContent = 'Copied'; } catch (e) { b.textContent = 'Copy not allowed here'; } setTimeout(() => b.textContent = 'Copy application', 2200); });
+    $('aclear').addEventListener('click', () => { form.reset(); try { localStorage.removeItem(KEY); } catch (e) {} showSoc(); go(0); });
+    load(); go(0);
   }
 }
 </script>
