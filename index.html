@@ -404,6 +404,34 @@ p,li{text-wrap:pretty}
 .tour{padding-top:clamp(40px,6vw,80px)}
 @media(max-width:1000px){.tourbox{grid-template-columns:minmax(0,1fr)}.tph{min-height:0;aspect-ratio:16/10;flex:none}}
 @media(max-width:860px){.hs span{font-size:12px;padding:5px 10px}.sage,.foot{border-radius:30px 30px 0 0;margin-top:-30px}.lcount{bottom:4vh}}
+
+/* ---------- phone pass ---------- */
+.wa{transition:opacity .4s,translate .4s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
+.wa.away{opacity:0;translate:0 24px;pointer-events:none}
+.near b{border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:12px;background:color-mix(in srgb,var(--card) 60%,transparent)}
+.near{gap:10px}
+.legend{display:none;flex-wrap:wrap;gap:8px 16px;margin-top:12px;font-size:13px;color:var(--soft)}.legend span{display:inline-flex;align-items:center;gap:7px}.legend i{width:12px;height:12px;border-radius:4px}
+@media(max-width:960px){.wa{width:58px;height:58px;padding:0;border-radius:50%;justify-content:center;right:16px;bottom:18px}.wa .wat{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.wa svg{width:26px;height:26px}}
+@media(max-width:620px){
+  .band{padding-inline:20px}
+  .hero3 .trust{font-size:12.5px;padding-right:12px}.hero3 .lead{font-size:16px}
+  .js .film{height:185vh}
+  .js .fwin{clip-path:inset(calc((1 - var(--t)) * 15%) calc((1 - var(--t)) * 9%) calc((1 - var(--t)) * 22%) calc((1 - var(--t)) * 9%) round calc((1 - var(--t)) * 220px) calc((1 - var(--t)) * 220px) calc((1 - var(--t)) * 18px) calc((1 - var(--t)) * 18px))}
+  .fword{font-size:21vw;bottom:7%}.js .fpin::before{top:7%;font-size:18px}
+  .js .spics .scap{display:none}
+  .stats b{font-size:58px}.stats span{font-size:14px}
+  .bar span{font-size:0;padding:0}.legend{display:flex}
+  .map text{font-size:15px}
+  .tourimg{border-radius:20px}.hs{width:40px;height:40px}.hs i{width:14px;height:14px}
+  .say{font-size:31px}
+  .sc{padding:22px 20px 24px}.sct p{font-size:16px}
+  .alum{font-size:22px;margin-top:56px}
+  .qcard{padding:20px}.opt{min-height:58px;font-size:15px}
+  form{padding:20px}
+  .fcta h2{font-size:40px}
+  .fmark{font-size:19vw;white-space:normal;line-height:.9}
+  .fcols{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 16px;padding:34px 0}.fcols>div:first-child{grid-column:1/-1}.fcols div:last-child{grid-column:1/-1}
+}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.mq{translate:0}.ph img,.finale>img{translate:0}}
 </style>
 </head>
@@ -562,7 +590,7 @@ p,li{text-wrap:pretty}
           <g font-family="Figtree, sans-serif" font-weight="600" font-size="12" fill="#0F3D2E">
             <text x="58" y="190" text-anchor="middle">House of OHM</text>
             <text x="214" y="112" text-anchor="middle" fill="#1F4A5A">Al Barsha Pond Park</text>
-            <text x="366" y="150" text-anchor="middle">Work From Park</text>
+            <text x="398" y="150" text-anchor="end">Work From Park</text>
           </g>
           <text x="20" y="30" font-family="Baskervville, serif" font-style="italic" font-size="15" fill="#7A5C24">A short walk from the door</text>
         </svg>
@@ -636,7 +664,7 @@ p,li{text-wrap:pretty}
     <div class="ocard"><h3>Three steps</h3><p class="lead" style="font-size:16px;margin-top:6px">We bring the residents, the host and the running of the house; you keep your villa looked after and occupied.</p>
       <ol><li><b>We talk.</b> Tell us about your villa: area, bedrooms and when it is free. We look at whether it suits a shared home.</li><li><b>We prepare the home.</b> House rules, a live-in host, a room licence agreement for each resident and a capped number of housemates.</li><li><b>We run it.</b> Vetting, onboarding, the day-to-day and clear records of who lives there, every month.</li></ol></div>
     <div class="ocard"><h3>You earn your baseline rent first, then share the upside</h3><p class="lead" style="font-size:16px;margin-top:6px">A landlord partnership model: the exact terms are proposed and agreed villa by villa.</p>
-      <div class="bar" role="img" aria-label="Illustration: baseline rent first, then the upside shared between owner and OHM"><span style="flex:6;background:var(--sage)">Baseline rent</span><span style="flex:2.4;background:var(--ch)">Upside, owner</span><span style="flex:1.6;background:#B8954A">Upside, OHM</span></div>
+      <div class="bar" role="img" aria-label="Illustration: baseline rent first, then the upside shared between owner and OHM"><span style="flex:6;background:var(--sage)">Baseline rent</span><span style="flex:2.4;background:var(--ch)">Upside, owner</span><span style="flex:1.6;background:#B8954A">Upside, OHM</span></div><div class="legend" aria-hidden="true"><span><i style="background:var(--sage)"></i>Baseline rent</span><span><i style="background:var(--ch)"></i>Upside, owner</span><span><i style="background:#B8954A"></i>Upside, OHM</span></div>
       <p class="cap">Illustrative only. Terms are proposals, agreed with each owner in writing.</p>
       <h3 style="margin-top:22px;font-size:21px">So you don't have to</h3><p class="cap" style="font-size:15px">House of OHM in Al Barsha 3 is our working proof: a founders' residence run by a live-in host.</p>
       <div class="handle"><span><b>Residents</b> · vetted, matched by a person</span><span><b>A live-in host</b> · judgement, culture and care</span><span><b>House rules</b> · quiet hours, guests, shared spaces</span><span><b>Records</b> · who lives there, up to date</span><span><b>Upkeep</b> · looked after, not just let</span><span><b>Neighbours</b> · a calm, well-run house next door</span></div></div>
@@ -655,7 +683,7 @@ p,li{text-wrap:pretty}
   <p class="fmark" aria-hidden="true">House of <i>OHM</i></p>
   <div class="fbase"><span>© 2026 House of OHM · Al Barsha 3, Dubai</span><a href="#top">Back to top ↑</a></div>
 </div></footer>
-<a class="pill wa" href="https://wa.me/971502803973?text=HOME" aria-label="WhatsApp House of OHM"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.4 7.5L3.5 21l1.4-4.7A8.5 8.5 0 1 1 21 12z"/></svg>WhatsApp HOME</a>
+<a class="pill wa" href="https://wa.me/971502803973?text=HOME" aria-label="WhatsApp House of OHM"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.4 7.5L3.5 21l1.4-4.7A8.5 8.5 0 1 1 21 12z"/></svg><span class="wat">WhatsApp HOME</span></a>
 
 <script>
 {
@@ -988,6 +1016,18 @@ p,li{text-wrap:pretty}
     setTimeout(() => open(0), 0);
   }
   document.querySelectorAll('.pill, .fcols a').forEach(b => { for (const n of b.childNodes) if (n.nodeType === 3 && /[→↗]\s*$/.test(n.textContent)) { const t = n.textContent.replace(/\s*([→↗])\s*$/, ''); const sp = document.createElement('span'); sp.className = 'arr'; sp.textContent = n.textContent.trim().slice(-1); n.textContent = t + ' '; b.append(sp); break; } });
+}
+</script>
+<script>
+{
+  const wa = document.querySelector('.wa');
+  if (wa) {
+    const zones = [document.querySelector('.hero3'), document.getElementById('apply'), document.getElementById('quiz'), document.querySelector('.foot')].filter(Boolean);
+    const vis = new Set();
+    const set = () => wa.classList.toggle('away', vis.size > 0);
+    const io = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? vis.add(e.target) : vis.delete(e.target)); set(); }, { rootMargin: '0px 0px -15% 0px' });
+    zones.forEach(z => io.observe(z));
+  }
 }
 </script>
 <script>document.querySelectorAll("img[data-k]").forEach(function(i){var o=document.querySelector('img[data-o="'+i.dataset.k+'"]');if(o)i.src=o.src;});</script>
